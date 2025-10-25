@@ -1,0 +1,16 @@
+{
+  "name": "workshop-banner",
+  "version": "1.0.0",
+  "description": "Mission 300 Workshop Banner HTML to PDF Converter",
+  "main": "convert-to-pdf.js",
+  "scripts": {
+    "convert": "node convert-to-pdf.js",
+    "convert-portrait": "node convert-to-portrait-pdf.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}

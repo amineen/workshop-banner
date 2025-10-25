@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mission 300 Distribution System Workshop Banner</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', 'Helvetica', sans-serif;
+            background: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .banner {
+            width: 100%;
+            max-width: 1920px;
+            min-height: 700px;
+            position: relative;
+            overflow: hidden;
+            background-image: url('images/bg2.jpeg');
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* Dark overlay for readability */
+        .bg-layer {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 40, 40, 0.7);
+            z-index: 0;
+            pointer-events: none;
+        }
+        
+        /* Top header bar with logos */
+        .top-bar {
+            position: relative;
+            z-index: 1;
+            background: linear-gradient(135deg, rgba(25, 60, 60, 0.95) 0%, rgba(30, 70, 70, 0.95) 100%);
+            padding: 30px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid #22c55e;
+        }
+        
+        .corner-logo {
+            height: 80px;
+            width: auto;
+            object-fit: contain;
+            background: white;
+            padding: 12px;
+            border-radius: 8px;
+        }
+        
+        /* Mission 300 badge in center */
+        .mission-badge {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #34c569;
+            color: white;
+            padding: 12px 40px;
+            border-radius: 30px;
+            font-size: 30px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+        
+        /* Main content area */
+        .main-content {
+            position: relative;
+            z-index: 1;
+            padding: 50px 70px;
+            background: transparent;
+        }
+        
+        /* Title section */
+        .title-section {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 40px;
+            border-bottom: none;
+        }
+        
+        .main-title {
+            font-size: 90px;
+            font-weight: 900;
+            color: #ffffff;
+            margin-bottom: 25px;
+            line-height: 1.1;
+            letter-spacing: -1px;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+        }
+        
+        .subtitle {
+            font-size: 30px;
+            font-weight: 400;
+            color: #ffffff;
+            line-height: 1.6;
+            max-width: 1400px;
+            margin: 0 auto;
+            background: transparent;
+            padding: 18px 25px;
+            /* border-radius: 12px; */
+            border-left: 6px solid #22c55e;
+        }
+        
+        /* Info cards section */
+        .info-section {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-bottom: 40px;
+            padding: 40px 0;
+        }
+        
+        .info-card {
+            text-align: center;
+            flex: 0 1 auto;
+        }
+        
+        .info-icon {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        
+        .info-label {
+            font-size: 14px;
+            color: #22c55e;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        
+        .info-text {
+            font-size: 28px;
+            font-weight: 700;
+            color: #ffffff;
+            line-height: 1.3;
+        }
+        
+        /* Organizers section */
+        .organizers-section {
+            background: transparent;
+            padding: 30px 40px;
+            /* border-radius: 12px; */
+            border-left: 5px solid #22c55e;
+            margin-bottom: 40px;
+        }
+        
+        .org-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+        
+        .org-main {
+            flex: 1;
+        }
+        
+        .org-label {
+            font-size: 12px;
+            color: #22c55e;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .org-name {
+            font-size: 26px;
+            font-weight: bold;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+        
+        .org-details {
+            font-size: 16px;
+            color: #e0e0e0;
+            line-height: 1.5;
+        }
+        
+        .highlight-lec {
+            color: #22c55e;
+            font-weight: bold;
+            font-size: 18px;
+            background: rgba(34, 197, 94, 0.15);
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+        
+        .initiative-box {
+            background: transparent;
+            padding: 25px 35px;
+            /* border-radius: 10px; */
+            border-left: 5px solid #22c55e;
+            text-align: center;
+        }
+        
+        .initiative-label {
+            font-size: 20px;
+            color: #22c55e;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        
+        .initiative-text {
+            font-size: 18px;
+            font-weight: 600;
+            color: #ffffff;
+            line-height: 1.4;
+        }
+        
+        /* Partner logos section */
+        .partners-section {
+            background: transparent;
+            padding: 20px 40px;
+            border-radius: 12px;
+            border: none;
+        }
+        
+        .partners-label {
+            text-align: center;
+            font-size: 16px;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .partners-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+        
+        .partners-grid img {
+            height: 65px;
+            width: auto;
+            object-fit: contain;
+            opacity: 1;
+            background: white;
+            padding: 8px 12px;
+            border-radius: 8px;
+        }
+        
+        /* Print optimization */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .banner {
+                box-shadow: none;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="banner">
+        <!-- Background image -->
+        <div class="bg-layer"></div>
+        
+        <!-- Top bar with logos and mission badge -->
+        <div class="top-bar">
+            <img class="corner-logo" src="images/lec.jpg" alt="LEC">
+            <div class="mission-badge">MISSION 300 LIBERIA</div>
+            <img class="corner-logo" src="images/nreca.png" alt="NRECA International">
+        </div>
+        
+        <!-- Main content -->
+        <div class="main-content">
+            <!-- Title section -->
+            <div class="title-section">
+                <h1 class="main-title">Transmission and Distribution Workshop</h1>
+                <p class="subtitle">Enhancing Resilience and Optimizing Standards in Transmission and Distribution Networks for Accelerated Energy Access Expansion</p>
+            </div>
+            
+            <!-- Date and location -->
+            <div class="info-section">
+                <div class="info-card">
+                    <div class="info-icon"><img src="images/cal.png" alt="Calendar" style="height: 56px; width: auto;"></div>
+                    <div class="info-label">Date</div>
+                    <div class="info-text">November 5–6, 2025</div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><img src="images/clock.png" alt="Calendar" style="height: 56px; width: auto;"></div>
+                    <div class="info-label">Time</div>
+                    <div class="info-text">9:00 AM – 4:00 PM</div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📍</div>
+                    <div class="info-label">Location</div>
+                    <div class="info-text">Bella Casa Hotel<br> 3rd Street Sinkor, Monrovia</div>
+                </div>
+            </div>
+            
+            <!-- Organizers -->
+            <div class="organizers-section">
+                <div class="org-row">
+                    <div class="org-main">
+                        <div class="org-label">Hosted By</div>
+                        <div class="org-name">NRECA International</div>
+                        <div class="org-details">In collaboration with <span class="highlight-lec">LEC</span> and key sector stakeholders — LERC, RREA, MME, LSA, EPA, and Partners</div>
+                    </div>
+                    <div class="initiative-box">
+                        <div class="initiative-label">A Mission 300 Initiative</div>
+                        <div class="initiative-text">Supporting Resilient, Reliable,<br>and Sustainable Energy Access in Liberia</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Sponsors logos -->
+            <div class="partners-section">
+                <div class="partners-label">Funding Partners</div>
+                <div class="partners-grid">
+                    <img src="images/rfcc.png" alt="RFCC">
+                    <img src="images/wb.jpg" alt="World Bank">
+                    <img src="images/afdb.png" alt="African Development Bank">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
